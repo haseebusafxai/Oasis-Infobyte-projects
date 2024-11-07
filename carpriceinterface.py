@@ -5,6 +5,8 @@ from sklearn.preprocessing import StandardScaler
 import pickle
 import plotly.graph_objects as go
 
+import utils.transport
+import utils.session
 # Set page configuration
 st.set_page_config(
     page_title="Car Price Predictor",
